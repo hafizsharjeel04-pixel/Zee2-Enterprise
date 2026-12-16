@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zee2-enterprice.vercel.app/sitemap.xml
